@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050816">
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="clock-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Chrono</span>
+      </div>
+      <div class="controls">
+        <div class="format-toggle" role="group" aria-label="Time format">
+          <button type="button" class="format-option active" data-format="12" aria-pressed="true">12H</button>
+          <button type="button" class="format-option" data-format="24" aria-pressed="false">24H</button>
+        </div>
+        <button type="button" class="icon-button" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="clock-card" aria-live="polite">
+      <div class="glow glow-one" aria-hidden="true"></div>
+      <div class="glow glow-two" aria-hidden="true"></div>
+      <p class="eyebrow">LOCAL TIME</p>
+      <div class="time-row">
+        <time id="time">00:00:00</time>
+        <span id="period" class="period">AM</span>
+      </div>
+      <div class="divider"></div>
+      <div class="date-row">
+        <p id="day">Monday</p>
+        <p id="date">January 1, 2026</p>
+      </div>
+    </section>
+
+    <footer>
+      <span class="status-dot"></span>
+      <span>System synchronized</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
